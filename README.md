@@ -56,6 +56,17 @@ Approximately 3.97 billion barrels of combined crude oil and condensate producti
 ### 2026 Performance
 Production reached approximately 502.26 million barrels between January and October 2026. This represents partial-year data.
 
+## DASHBOARD PREVIEW
+
+### 1. KEY INSIGHTS AND GENERAL OVERVIEW
+[View Dashboard Screenshot](<KEY_INSIGHTS_AND_GENERAL_OVERVIEW.png>)
+
+### 2. PRODUCTION ANALYSIS
+[View Production Analysis](<PRODUCTION_ANALYSIS.png>)
+
+### 3. YEAR-ON-YEAR ANALYSIS
+[View Year-on-Year Analysis](<YEAR_ON_YEAR_ANALYSIS.png>)
+
 ## Dashboard Features
 - Production KPI cards
 - Monthly production trend analysis
